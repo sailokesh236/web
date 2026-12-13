@@ -5,6 +5,6 @@ I build responsive, fast web apps and care about clean UI and good user experien
 
 ## 🛠 Tech Stack
 HTML · CSS · JavaScript · React · Tailwind CSS · Git · GitHub
-(add only what you can confidently discuss)
+
 
 
